@@ -1,0 +1,38 @@
+body{
+    background-color: red;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container{
+    width:25%;
+    margin:auto;
+    margin-top: 25%;
+    margin-bottom: 25%;
+}
+#h1{
+    color:white;
+}
+button{
+      /* Layout & Spacing */
+  display: inline-block;
+  padding: 12px 24px;
+  
+  /* Typography */
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  
+  /* Appearance */
+  color: brown;
+  background-color:beige;
+  border: none;
+  border-radius: 8px;
+  
+  /* Interactivity */
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}

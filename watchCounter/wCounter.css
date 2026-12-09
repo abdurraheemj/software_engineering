@@ -1,0 +1,45 @@
+.container{
+    width: 25%;
+    margin: auto;
+    background-color: burlywood;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+
+}
+img{
+    width: 100%;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+body{
+    width:100lvw;
+    height:100lvh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+      /* Layout & Spacing */
+  /* display: inline-block; */
+  padding: 12px 24px;
+  
+  /* Typography */
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  
+  /* Appearance */
+  color: brown;
+  background-color:beige;
+  border: none;
+  border-radius: 8px;
+  
+  /* Interactivity */
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-bottom: 10px;
+  
+}

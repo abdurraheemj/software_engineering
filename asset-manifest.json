@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/software_engineering/static/css/main.91043191.css",
+    "main.js": "/software_engineering/static/js/main.7bb30cb5.js",
+    "static/js/453.8994af9a.chunk.js": "/software_engineering/static/js/453.8994af9a.chunk.js",
+    "index.html": "/software_engineering/index.html",
+    "main.91043191.css.map": "/software_engineering/static/css/main.91043191.css.map",
+    "main.7bb30cb5.js.map": "/software_engineering/static/js/main.7bb30cb5.js.map",
+    "453.8994af9a.chunk.js.map": "/software_engineering/static/js/453.8994af9a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91043191.css",
+    "static/js/main.7bb30cb5.js"
+  ]
+}

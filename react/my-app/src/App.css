@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem 1rem;
+  background: #f3f5fb;
+  color: #20243a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.todo-app {
+  width: min(100%, 38rem);
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #e6e8f0;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 1rem 2.5rem rgb(35 42 70 / 8%);
+}
+
+.todo-app h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.7rem, 5vw, 2.2rem);
+  letter-spacing: -0.04em;
+}
+
+.task-form {
+  display: flex;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.task-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #d6d9e5;
+  border-radius: 0.7rem;
+  color: inherit;
+  font: inherit;
+}
+
+.task-input:focus-visible,
+.task-form button:focus-visible,
+.task-actions button:focus-visible {
+  outline: 3px solid #aeb8ff;
+  outline-offset: 2px;
+}
+
+.task-form button,
+.task-actions button {
+  min-height: 2.75rem;
+  padding: 0.6rem 0.9rem;
+  border: 0;
+  border-radius: 0.65rem;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.task-form button:hover,
+.task-actions button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.add-button {
+  background: #4f46e5;
+}
+
+.add-button:hover {
+  background: #4338ca;
+}
+
+.task-list {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 0;
+  padding: 0.8rem;
+  border: 1px solid #e8eaf1;
+  border-radius: 0.8rem;
+  background: #fcfcfe;
+}
+
+.task-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task-title.completed {
+  color: #777d90;
+  text-decoration: line-through;
+}
+
+.task-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.5rem;
+}
+
+.done-button {
+  background: #16845b;
+}
+
+.done-button:hover:not(:disabled) {
+  background: #116d4a;
+}
+
+.delete-button {
+  background: #d94343;
+}
+
+.delete-button:hover {
+  background: #bb3030;
+}
+
+.task-actions button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 1rem 0.75rem;
+  }
+
+  .todo-app {
+    margin: 0.5rem auto;
+    padding: 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .task-actions {
+    width: 100%;
+  }
+
+  .task-actions button {
+    flex: 1;
+    min-height: 2.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
